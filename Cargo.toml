@@ -6,7 +6,8 @@ rust-version = "1.70"
 license = "MIT"
 description = "Pose-graph factor graph optimization (Gauss-Newton) with a checkable chi-squared/gradient certificate, zero dependencies"
 repository = "https://github.com/SuperInstance/factor-graph-core"
-homepage = "https://github.com/SuperInstance/factor-graph-core"
+documentation = "https://docs.rs/factor-graph-core"
+homepage = "https://crates.io/crates/factor-graph-core"
 keywords = ["factor-graph", "slam", "pose-graph", "optimization", "robotics"]
 categories = ["science", "mathematics"]
 

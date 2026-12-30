@@ -8,8 +8,12 @@ prior and between factors, dense Gauss-Newton, and a returned
 converged }`. If the gradient norm at the answer is not near zero, the
 crate says so instead of asking you to trust it.
 
-Not yet on crates.io at first push; the publish sequencer enqueues it
-behind the current queue. Until then use the git dependency.
+Scope: 2-D pose-graph optimization (robotics). "Factor graph" here is the
+GTSAM/g2o sense — variables and measurement factors over poses — not a
+causal graph and not a probabilistic-graph-inference library.
+
+Install: `cargo add factor-graph-core`. Library crate (no CLI binary).
+API docs: <https://docs.rs/factor-graph-core>.
 
 ## Thesis
 
